@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ML / Models
+*.pt
+*.pth
+*.onnx
+models/weights/*.pt
+runs/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Upload temp
+server/uploads/
+!server/uploads/.gitkeep
+
+# Data (large files)
+data/processed/
+data/raw/
+CLEVR_v1.0/
+
+# Logs
+*.log
+/tmp/

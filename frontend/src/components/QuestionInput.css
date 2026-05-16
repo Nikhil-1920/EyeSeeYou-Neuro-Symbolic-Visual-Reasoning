@@ -1,0 +1,24 @@
+.query-card { padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+.query-header { display: flex; align-items: center; justify-content: space-between; }
+.query-title  { font-size: 18px; font-weight: 700; }
+.query-input-row { display: flex; gap: 8px; }
+
+.sug-label {
+  font-size: 11px; color: var(--text-muted);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+.sug-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.sug-btn {
+  padding: 5px 11px; background: var(--bg-surface-2);
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  color: var(--text-secondary); font-size: 12px; cursor: pointer;
+  font-family: var(--font-sans);
+  transition: all 0.15s ease;
+}
+.sug-btn:hover:not(:disabled) {
+  background: rgba(124,58,237,0.12);
+  border-color: var(--accent-purple);
+  color: var(--accent-purple2);
+}
+.sug-btn:disabled { opacity: 0.4; cursor: default; }

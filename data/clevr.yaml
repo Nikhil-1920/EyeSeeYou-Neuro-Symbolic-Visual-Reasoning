@@ -1,0 +1,14 @@
+# CLEVR dataset configuration for YOLOv8 training
+# Single class: we detect all objects as "object" class
+# Attribute classification (color, shape, material, size) is done post-hoc via HSV analysis
+
+path: data/processed/yolo   # root dataset dir (relative to project root)
+train: images/train          # train images
+val: images/val              # val images
+
+# Number of classes
+nc: 1
+
+# Class names
+names:
+  0: object

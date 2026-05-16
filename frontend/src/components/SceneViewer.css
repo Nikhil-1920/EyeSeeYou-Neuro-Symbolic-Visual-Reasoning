@@ -1,0 +1,53 @@
+.detection-card {
+  display: flex; flex-direction: column; gap: 16px;
+  padding: 20px;
+}
+.det-toolbar {
+  display: flex; align-items: center;
+  justify-content: space-between; flex-wrap: wrap; gap: 8px;
+}
+.det-stats { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+.det-image-wrap {
+  position: relative; border-radius: var(--radius-md);
+  overflow: hidden; background: #000;
+  line-height: 0;
+}
+.det-image {
+  width: 100%; display: block;
+  border-radius: var(--radius-md);
+}
+.det-canvas {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}
+
+.obj-list-title {
+  font-size: 11px; color: var(--text-muted);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+.obj-grid {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.obj-chip {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px; border-radius: var(--radius-sm);
+  border-left: 3px solid var(--obj-color, #fff);
+  min-width: 0;
+}
+.obj-num {
+  font-size: 11px; font-weight: 700;
+  padding: 2px 6px; border-radius: 4px;
+  flex-shrink: 0; font-family: var(--font-mono);
+}
+.obj-attrs {
+  font-size: 12px; color: var(--text-secondary);
+  font-weight: 500; flex: 1; min-width: 0;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.obj-conf {
+  font-size: 11px; color: var(--text-muted);
+  font-family: var(--font-mono);
+}
