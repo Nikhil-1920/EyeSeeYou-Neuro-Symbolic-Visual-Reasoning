@@ -32,19 +32,27 @@ htmlcov/
 *.pt
 *.pth
 *.onnx
-models/weights/*.pt
 runs/
 
 # Frontend
 frontend/node_modules/
 frontend/dist/
 frontend/.env
+frontend/.vite/
+
+# Vite cache (anywhere)
+**/.vite/
+**/node_modules/
 
 # Upload temp
-server/uploads/
+server/uploads/*
 !server/uploads/.gitkeep
 
-# Data (large files)
+# Duplicate / accidental files
+license copy
+*\ copy
+
+# Data (large raw datasets)
 data/processed/
 data/raw/
 CLEVR_v1.0/
@@ -52,3 +60,4 @@ CLEVR_v1.0/
 # Logs
 *.log
 /tmp/
+
